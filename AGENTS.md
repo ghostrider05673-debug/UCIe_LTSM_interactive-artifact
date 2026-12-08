@@ -8,7 +8,7 @@ This repository is a dependency-free static web app for exploring the UCIe Link 
 
 ## Project Map
 
-- `index.html` defines the page structure, four views, and local stylesheet/script/reference links.
+- `index.html` defines the page structure, five views, and local stylesheet/script/reference links.
 - `styles.css` contains the app's visual and responsive styling.
 - `app.js` owns the state data, specification notes, graph layout, and rendering/interaction logic.
 - `UCIe_3.0_Chapter7_Sideband_Messages 1.html` is the local sideband-message reference embedded by the Sideband Messages view. Its space is URL-encoded in the iframe path in `index.html`; preserve this pairing if renaming it.

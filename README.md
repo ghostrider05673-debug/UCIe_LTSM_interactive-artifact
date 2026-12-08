@@ -36,7 +36,7 @@ The workflow publishes the repository root. Keep the HTML, CSS, JavaScript, and 
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Main page structure and the four view containers |
+| `index.html` | Main page structure and the five view containers |
 | `styles.css` | Layout, responsive styling, and graph presentation |
 | `app.js` | LTSM state/transition data and rendering and interaction logic |
 | `UCIe_3.0_Chapter7_Sideband_Messages 1.html` | Bundled sideband-message reference shown in the app |
@@ -52,6 +52,38 @@ The app is plain HTML, CSS, and JavaScript with no external runtime dependencies
 - The HTML provides the view containers; `app.js` renders the tree, matrix, and SVG graph into them.
 
 When changing state data, check that each transition target refers to a known state or substate and that the graph, tree, and matrix remain consistent. Keep local assets beside `index.html` unless you also update their relative paths.
+
+### Contributing
+
+The repository is public, so anyone can read and clone the code. A local Git commit does not require special access; pushing directly to this repository does. If you do not have write access, use a fork and submit a pull request.
+
+1. Read `AGENTS.md` before making changes. It contains project-specific guidance for AI coding agents. Give the file to your coding agent or configure your tool to load it; it guides the agent but does not train or fine-tune an AI model.
+2. If you have write access, clone this repository. Otherwise, fork it on GitHub and clone your fork. Then create a feature branch:
+
+   ```powershell
+   # Fork workflow: replace YOUR-USERNAME with your GitHub username.
+   git clone https://github.com/YOUR-USERNAME/UCIe_LTSM_interactive-artifact.git
+   # If you have write access, clone the original repository instead:
+   # git clone https://github.com/ghostrider05673-debug/UCIe_LTSM_interactive-artifact.git
+   Set-Location UCIe_LTSM_interactive-artifact
+   git switch -c feature/short-description
+   ```
+
+3. Make a focused change and run the relevant checks in the **Manual smoke check** section below. For documentation-only changes, check links and run `git diff --check`.
+4. Review your changes with `git diff`, then commit locally:
+
+   ```powershell
+   git add .
+   git commit -m "Describe your change"
+   ```
+
+5. Push your branch. If you cloned your fork, push there; if you have write access, you can push directly to this repository:
+
+   ```powershell
+   git push -u origin feature/short-description
+   ```
+
+6. If you pushed to a fork, open a pull request against this repository’s `main` branch and describe what changed and how you checked it. A maintainer will review it before merging.
 
 ### Manual smoke check
 
