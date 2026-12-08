@@ -38,6 +38,7 @@ The workflow publishes the repository root. Keep the HTML, CSS, JavaScript, and 
 | --- | --- |
 | `index.html` | Main page structure and the five view containers |
 | `styles.css` | Layout, responsive styling, and graph presentation |
+| `favicon.svg` | State-flow icon displayed in the browser tab |
 | `app.js` | LTSM state/transition data and rendering and interaction logic |
 | `UCIe_3.0_Chapter7_Sideband_Messages 1.html` | Bundled sideband-message reference shown in the app |
 | `UCIe_ch_04_logical_physical_layer.pdf` | Local UCIe logical/physical-layer reference document |
